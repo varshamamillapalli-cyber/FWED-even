@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "npm --prefix SPM run dev"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.11.0"
+  }
+}
